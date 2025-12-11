@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Naslovna stranica</title>
+</head>
+<body>
+
+    <h1>Moja putovanja</h1>
+
+    <div class="Ludwigsburg">
+        <h1>Ludwigsburg</h1>
+        <p>Godine <strong>2024.</strong> posjetila sam <strong>Njemačku</strong>. U <strong>Ludwigsburgu</strong> sam bila na poznatoj izložbi tikva, gdje je sve bilo u znaku jeseni i kreativnih kreacija od tikvi.</p>    
+        <h2>Najzanimljivije skulpture od tikvi:</h2>
+        <ul>
+            <li>Elsa i Olaf (Frozen)</li>
+            <li>Margot iz Simpsonovih</li>
+            <li>Parfem Chanel N°5</li>
+        </ul>
+    </div>
+
+    <div class="Munchen">
+        <h1>München</h1>
+        <p>U <span class="italic-bold-munchen">Münchenu</span> sam imala priliku prisustvovati utakmici između <em>Bayern Münchena</em> i <em>Dinama</em> koja se održala 17.09.2024. Atmosfera je bila nevjerojatna i taj doživljaj neću nikada zaboraviti. Utakmica je počela u 21<sup>00</sup>h. Ovo je bila utakmica Uefa Lige prvaka sezone 2023.<sub>/24.</sub>. </p>
+        <h2>Statistika utakmice:</h2>
+        <div class="statistika-odjeljak">
+            <ol>
+                <li><strong>Golovi:</strong> Bayern München <span class="statistika">9</span>, Dinamo <span class="statistika">2</span></li>
+                <li><strong>Posjed lopte:</strong> Bayern München <span class="statistika">70%</span>, Dinamo <span class="statistika">30%</span></li>
+                <li><strong>Žuti kartoni:</strong> Bayern München <span class="statistika">0</span>, Dinamo <span class="statistika">1</span></li>
+            </ol>
+        </div>
+        <p>Ova statistika pokazuje dominaciju Bayerna u utakmici i dinamiku posjeda lopte.</p>
+    </div>
+
+    <div class="kontakt-forma">
+        <h2>Podijeli svoje putovanje</h2>
+        <form id="putovanje-forma">
+            <fieldset>
+            <legend>Unesi svoje podatke</legend>
+
+                <label for="ime">Ime i prezime:</label>
+                <input type="text" id="ime" name="ime" placeholder="Unesi ime i prezime" required>
+
+                <label for="email">Email adresa:</label>
+                <input type="email" id="email" name="email" placeholder="primjer@gmail.com" required>
+
+                <label for="grad">Odaberi grad koji si posjetio/la:</label>
+                <select id="grad" name="grad">
+                    <option value="">-- Odaberi grad --</option>
+                    <option value="ludwigsburg">Ludwigsburg</option>
+                    <option value="munchen">München</option>
+                    <option value="drugo">Drugi grad</option>
+                </select>
+
+                <label for="prijevoz">Vrsta prijevoza:</label>
+                <input list="prijevoz" name="prijevoz" id="vrsta-prijevoza" placeholder="npr. automobil, vlak, avion">
+                <datalist id="prijevoz">
+                    <option value="Automobil">
+                    <option value="Avion">
+                    <option value="Autobus">
+                    <option value="Vlak">
+                </datalist>
+
+                <label for="poruka">Kratki dojam:</label>
+                <input type="text" id="poruka" name="poruka" placeholder="Napiši kratki komentar">
+
+                <button type="submit" value="Pošalji">Pošalji</button>
+            </fieldset>
+        </form>
+    </div>
+
+    <div class="rezultati-utakmice">
+        <h2>Rezultati po poluvremenima</h2>
+        <table id="rezultati">
+            <thead>
+                <tr>
+                    <th>Momčad</th>
+                    <th>1. poluvrijeme</th>
+                    <th>2. poluvrijeme</th>
+                    <th>Ukupno</th>
+                </tr>
+            </thead>
+            
+            <tbody>
+                <tr>
+                    <td rowspan="2">Bayern München</td>
+                    <td>3</td>
+                    <td>6</td>
+                    <td>9</td>
+                </tr>
+                <tr>
+                    <td colspan="3">Rezime golova</td>
+                </tr>
+                <tr>
+                    <td>Dinamo</td>
+                    <td>0</td>
+                    <td>2</td>
+                    <td>2</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="mini-putovanja">
+    <h2>Mini europska putovanja</h2>
+
+        <div class="grad" data-drzava="Italija">
+            <div class="oznaka">Italija</div>
+            <h3>Firenca</h3>
+            <img src="Slike/rijeka Arno.jpg" alt="Firenca">
+            <p>Godine <strong>2023.</strong> bila sam u <strong>Firenci</strong>. Super je bilo vidjeti galerije i mostove preko rijeke Arno. Grad je prepun renesansne arhitekture.</p>
+        </div>
+
+        <div class="grad" data-drzava="San Marino">
+            <div class="oznaka">San Marino</div>
+            <h3>San Marino</h3>
+            <img src="Slike/San Marino.jpg" alt="San Marino">
+            <p>Godine <strong>2023.</strong> posjetila sam i <strong>San Marino</strong>. Mali grad-država s kul starim zidinama i tvrđavama. Pogled je predivan, totalno chill mjesto za šetnju.</p>
+        </div>
+    </div>
+
+    <div class="sekcija-firenca">
+    <!--wrapper za poravnanje unutarnjih elemenata-->
+        <div class="wrapper-firenca">
+            <div class="firenca-uvod">
+                <div class="firenca-tekst">
+                    <h2>Firenca</h2>
+                    <p class="opis-firenca">
+                        Firenca je glavni grad regije Toskana u Italiji, poznata po svojoj renesansnoj arhitekturi i kulturnoj baštini. Smještena je na rijeci Arno i jedno je od najposjećenijih turističkih odredišta u Italiji. Godine 1982., UNESCO je uvrstio stari povijesni centar na popis svjetske baštine. Zbog svoje kulturne važnosti, Firencu nazivaju "talijanska Atena".
+                    </p>
+                </div>
+                <div class="firenca-mapa">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d92181.10087065562!2d11.158567073514233!3d43.77992855034196!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132a56a680d2d6ad%3A0x93d57917efc72a03!2sFirenca%2C%20Italija!5e0!3m2!1shr!2shr!4v1764513181019!5m2!1shr!2shr"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="galerija">
+                <h3>Galerija Firenca</h3>
+                <div class="slike">
+                    <img src="Slike/Firenca_galerija_1.jpg" alt="Firenca 1">
+                    <img src="Slike/Firenca_galerija_2.jpg" alt="Firenca 2">
+                </div>
+            </div>
+
+            <h3>PDF vodič za Firencu</h3>
+            <object data="Dokumenti/MAPPA FIRENZE EN.pdf" type="application/pdf" class="pdf-vodic"></object>
+            <p><a href="Dokumenti/MAPPA FIRENZE EN.pdf" download>Preuzmite PDF vodič</a></p>
+
+            <p class="vanjski-link-firenca">
+                Više informacija o Firenci možete pronaći na 
+                <a href="https://www.italia.it/en/tuscany/florence" target="_blank">službenoj stranici Firence</a>
+            </p>
+
+        </div>
+    </div>
+
+    <div class="sekcija-sanmarino">
+        <!--wrapper za poravnanje unutarnjih elemenata-->
+        <div class="wrapper-sanmarino">
+            <div class="sanmarino-uvod">
+                <div class="sanmarino-tekst">
+                    <h2>San Marino</h2>
+                    <p class="opis-sanmarino">
+                        San Marino, službeno Republika San Marino (tal. Serenissima Repubblica di San Marino), 
+                        je mala država u Europi, potpuno okružena teritorijem Italije. Površinom je u Europi 
+                        jedino veća od Vatikana i Monaka. Smješten je na planini Titano i jedan je od najstarijih 
+                        suverenih država u Europi. Posjetitelji uživaju u prekrasnim panoramskim pogledima, 
+                        kulturnim znamenitostima i šarmantnim ulicama starog grada.
+                    </p>
+                </div>
+
+                <div class="sanmarino-video">
+                    <video controls>
+                        <source src="Videi/San Marino_Video.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+
+            <div class="galerija">
+                <h3>Galerija San Marino</h3>
+                <div class="slike">
+                    <img src="Slike/SanMarino_galerija_1.jpg" alt="San Marino 1">
+                    <img src="Slike/SanMarino_galerija_2.jpg" alt="San Marino 2">
+                </div>
+            </div>
+
+            <div class="audio-container">
+                <h3>Himna San Marina</h3>
+                <audio controls>
+                    <source src="Audio/Himna_San Marino.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+
+            <div class="iframe-sanmarino">
+                <h3>Službena stranica San Marina</h3>
+                <iframe src="https://www.sanmarinosite.com/en/" title="San Marino web" allowfullscreen></iframe>
+                <p>
+                    <a href="https://www.sanmarinosite.com/en/" download>Proučite detaljnije</a>
+                </p>
+            </div>
+
+            <div class="embed-pdf">
+                <h3>PDF vodič za San Marino</h3>
+                <embed src="Dokumenti/san-marino-unesco-guide-eng.pdf" type="application/pdf" class="pdf-vodic" width="100%" height="500px">
+            </div>
+
+            <div class="sanmarino-mapa-forma">
+
+                <div class="interaktivna-mapa">
+                    <h3>Zanimljivosti San Marina</h3>
+                    <p class="opis-broj">
+                        Kliknite na broj <strong>1</strong> i <strong>8</strong> da saznate više o tim znamenitostima.
+                    </p>
+
+                    <img src="Slike/SanMarino_detaljna mapa.png" usemap="#sanmarino-map" alt="Zanimljivosti San Marina" class="mapa-slika">
+
+                    <map name="sanmarino-map">
+                        <area shape="circle" coords="375,445,25" href="https://www.sanmarinosite.com/en/things-to-see/monuments/towers/" target="_blank" alt="Guaita tvrđava">
+                        <area shape="circle" coords="440,525,25" href="https://www.atlasobscura.com/places/montale" target="_blank" alt="Montale">
+                    </map>
+                </div>
+
+                <div class="feedback-sekcija">
+                    <div class="feedback-forma">
+                        <h3>Napišite komentar o San Marinu</h3>
+                        <form id="feedback-sanmarino-form">
+                            <label for="ime-feedback-sm">Ime:</label>
+                            <input type="text" id="ime-feedback-sm" name="ime-feedback-sm" placeholder="Vaše ime">
+
+                            <label for="komentar-sm">Komentar:</label>
+                            <textarea id="komentar-sm" name="komentar-sm" placeholder="Vaš dojam"></textarea>
+
+                            <button type="submit">Pošalji komentar</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   
+</body>
+</html>
